@@ -1,0 +1,72 @@
+*{
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    padding: 30px;
+    background: midnightblue;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+header{
+    margin-bottom: 35px;
+}
+header h1{
+    font-size: 45px;
+    margin-bottom: 8px;
+    color: aquamarine;
+}
+header p{
+    color: lightsteelblue;
+    font-size: 17px;
+}
+main {
+    max-width: 950px;
+    margin: auto;
+}
+.preview {
+    background: darkslateblue;
+    padding: 15px;
+    border-radius: 12px;
+}
+.preview img{
+    width: 100%;
+    display: block;
+    border-radius: 8px;
+}
+#message {
+    color: lightsteelblue;
+    margin: 15px 0 5px;
+}
+#seed {
+    color: aquamarine;
+    margin: 20px;
+}
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+button {
+    padding: 14px 22px;
+    border: none;
+    border-radius: 7px;
+    background: mediumseagreen;
+    color: black;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+button:hover{
+    background: lightgreen;
+}
+button:disabled{
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+#downloadButton {
+    background: darkslategray;
+    color: white;
+}
